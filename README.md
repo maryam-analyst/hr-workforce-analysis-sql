@@ -10,7 +10,7 @@ Exploratory HR analysis using MySQL on a public HR dataset from [Ngulik Data](ht
 - **Headcount Overview:**
 Out of 500 employees in the table, 400 (80%) are active. Only 397 appear in the department breakdown because 3 active employees (`Surya Hartono`, `Rama Halim`, and `Bagus Yulianto`) don't have a matching `dept_id` in `departments`.
 - **Employee Distribution by Department:**
-Using the 397 mapped active employees, I counted headcount per department, calculated each team's percentage share, and ranked them from highest to lowest to identify the largest teams and check for any empty departments.
+Using the 397 mapped active employees, I counted headcount per department, calculated each team's percentage share, and ranked them from highest to lowest to identify the largest teams and check for any empty departments. This analysis supports company performance by aligning employee capacity across all departments.
 - **Data Discrepancy Audit:**
 I used a `LEFT JOIN` and `IS NULL` filter to isolate the 3 unmatched active employees, then inspected their full rows. To avoid making assumptions, I kept the raw data unchanged instead of editing or guessing their missing departments.
 
